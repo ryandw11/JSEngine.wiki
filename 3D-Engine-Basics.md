@@ -43,6 +43,12 @@ To hide the object you can do
 ```js
 cube.hide();
 ```
+  
+Objects can also be added using the Object manager  
+```js
+ObjectManager.add(cube);
+```
+
 
 ### Further information
 All objects can be chained. For example the following code works and the cube data is stored in the cube variable.
